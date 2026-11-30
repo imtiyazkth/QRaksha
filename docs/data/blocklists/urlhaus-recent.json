@@ -1,18 +1,13 @@
 {
   "source": "URLhaus recent (abuse.ch) — last 30 days",
-  "updatedAt": "2026-11-23T11:59:29.282Z",
-  "totalDomains": 10,
+  "updatedAt": "2026-11-30T13:09:57.630Z",
+  "totalDomains": 5,
   "totalIps": 0,
   "domains": [
-    "<!doctype html public \"-//w3c//dtd html 4.01//en\" \"http://www.w3.org/tr/html4/strict.dtd\">",
-    "</body></html>",
-    "</head><body>",
-    "<address>apache server at urlhaus.abuse.ch port 443</address>",
-    "<h1>gone</h1>",
-    "<hr>",
-    "<html><head>",
-    "<p>the requested resource is no longer available on this server and there is no forwarding address.",
-    "<title>410 gone</title>",
-    "please remove all references to this resource.</p>"
+    "410 gone: legacy urlhaus file exports are no longer available at this url.",
+    "get a free auth-key at https://auth.abuse.ch/ and switch to the new export urls:",
+    "help: https://contact.abuse.ch/",
+    "since 21 october 2026, abuse.ch file exports need an auth-key.",
+    "urlhaus.abuse.ch"
   ]
 }
